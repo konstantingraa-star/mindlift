@@ -1,0 +1,16 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (falls später npm verwendet wird)
+node_modules/
+package-lock.json
+
+# OS
+*.log
